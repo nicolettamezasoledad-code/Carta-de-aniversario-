@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💖 Carta de 1 Mes 💖</title>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffe6ea, #ffc0cb);
+      font-family: 'Poppins', sans-serif;
+      color: #4a2c2a;
+      text-align: center;
+      padding: 40px;
+      overflow: hidden;
+    }
+
+    .intro {
+      font-size: 2.2em;
+      color: #e91e63;
+      animation: fadeZoom 2.5s ease-in-out forwards;
+      margin-top: 120px;
+    }
+
+    .card {
+      display: none;
+      background: #fff;
+      border-radius: 25px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+      padding: 30px;
+      max-width: 600px;
+      margin: auto;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    h1 {
+      color: #e91e63;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    .firma {
+      margin-top: 30px;
+      font-weight: bold;
+      color: #e91e63;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 12px 25px;
+      font-size: 1em;
+      border: none;
+      border-radius: 20px;
+      background: #e91e63;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    @keyframes fadeZoom {
+      0% { opacity: 0; transform: scale(0.8); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Música suave -->
+  <audio id="musica" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_5b2a7f2b6a.mp3?filename=soft-piano-ambient-11157.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Animación inicial -->
+  <div class="intro" id="intro">
+    💕 Para ti, cariño 💕
+    <br>
+    <button onclick="mostrarCarta()">Abrir carta 💌</button>
+  </div>
+
+  <!-- Carta -->
+  <div class="card" id="card">
+    <h1>💞 Feliz Aniversario de 1 Mes 💞</h1>
+    <p><strong>Fecha:</strong> 23</p>
+    <p>
+      Mi amor, ya pasó un mes desde que comenzamos esta linda historia.  
+      Puede parecer poco tiempo, pero para mí ha sido suficiente para darme cuenta
+      de lo especial que eres y de lo feliz que me haces cada día.  
+      Gracias por tu cariño, tu apoyo y tu sonrisa. ❤️
+    </p>
+    <p class="firma">Con amor,<br>Niki 💕</p>
+  </div>
+
+  <script>
+    function mostrarCarta() {
+      document.getElementById("intro").style.display = "none";
+      document.getElementById("card").style.display = "block";
+      document.getElementById("musica").play();
+    }
+  </script>
+
+</body>
+</html>
